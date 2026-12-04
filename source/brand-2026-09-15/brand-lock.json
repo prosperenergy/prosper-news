@@ -10,7 +10,8 @@
   "assets": {
     "wordmark": {
       "path": "/assets/brand/official/prosper-wordmark-official.png",
-      "sha256": "a5c3a1c3bd3e12eebf44476cd7a9f77410e786d4ce21e91c4c97f302a8a8ca69"
+      "sha256": "d82cf136160730732901cc5cd5a21b948087af4a349533094d26d32f9df616a6",
+      "originalSha256": "a5c3a1c3bd3e12eebf44476cd7a9f77410e786d4ce21e91c4c97f302a8a8ca69"
     },
     "favicon": {
       "path": "/assets/brand/official/prosper-bolt-favicon-official.png",

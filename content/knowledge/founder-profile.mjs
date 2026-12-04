@@ -1,3 +1,4 @@
+import {profileImage} from './editorial.mjs';
 import {marked} from 'marked';
 
 export const founderProfile = {
@@ -16,18 +17,7 @@ const esc = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt
 const url = `/guides/${founderProfile.slug}/`;
 const headingId = value => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-export const founderProfileFeature = `<header class="founder-profile-feature story-hero profile-lead" aria-labelledby="founder-profile-title">
-  <div class="story-hero-media" aria-hidden="true"><img class="hero-day" src="/assets/prosper-home-day-20261013.webp" width="1536" height="1024" alt="" fetchpriority="high"><img class="hero-night" src="/assets/prosper-home-night-20261013.webp" width="1536" height="1024" alt=""></div>
-  <div class="story-hero-copy">
-    <p class="eyebrow">Latest interview · <time datetime="2026-10-13">October 13, 2026</time></p>
-    <h1 id="founder-profile-title">The man behind<br>the Prosper<br>Method.</h1>
-    <p class="story-standfirst">Family. Loss. Resilience. The people who shaped Craig Stratton, the story behind <em>Built Back Bold</em>, and the purpose driving Prosper’s next chapter.</p>
-    <p class="story-byline">Craig Stratton <span>/</span> Founder &amp; CEO</p>
-    <a class="button story-read" href="${url}">Read the interview <span aria-hidden="true">→</span></a>
-  </div>
-</header>`;
-
-export const earlierFounderLetter = `<section class="earlier-founder-letter" aria-labelledby="earlier-letter-title">
+export const earlierFounderLetter = `<section class="earlier-founder-letter founder-feature" aria-labelledby="earlier-letter-title">
   <div><p class="eyebrow">From the founder · October 4, 2026</p><h2 id="earlier-letter-title"><a href="/guides/be-the-one-they-follow/">Be the one they follow.</a></h2></div>
   <div><p>Craig’s earlier letter on earning trust, building leaders, and creating something people can count on.</p><a class="text-link" href="/guides/be-the-one-they-follow/">Read the letter <span aria-hidden="true">→</span></a></div>
 </section>`;
@@ -51,6 +41,7 @@ export function founderProfileBody(article) {
         <p class="profile-editor-note">Drawn from <em>Built Back Bold</em>, Craig’s résumé, recorded conversations, and written statements. Questions and first-person answers have been adapted and expanded for this profile.</p>
         <div class="share-row"><button type="button" data-copy-url="https://news.prospershield.io${url}">Copy link</button><button type="button" data-share>Share</button><button type="button" data-print>Print / save PDF</button><span class="share-status" role="status" aria-live="polite"></span></div>
       </div>
+      ${profileImage}
     </header>
     <div class="profile-reading">
       <aside class="profile-toc" aria-label="In this profile"><details><summary>Explore the conversation</summary><nav>${headings.map(h => `<a href="#${h.id}">${h.label}</a>`).join('')}</nav></details></aside>
