@@ -9,8 +9,7 @@ export const leadStory = `<section class="front-lead" aria-labelledby="lead-titl
     <a class="journal-link" href="${leadUrl}">Read the story <span aria-hidden="true">→</span></a>
   </div>
   <figure class="lead-image"><a href="${leadUrl}" aria-label="Read Craig Stratton’s research brief">
-    <img class="hero-day" src="/assets/prosper-home-day-20261013.webp" width="1536" height="1024" alt="Solar panels on the roof of a home in the evening sun" fetchpriority="high">
-    <img class="hero-night" src="/assets/prosper-home-night-20261013.webp" width="1536" height="1024" alt="The same solar home lit from within after nightfall">
+    <img class="hero-night" src="/assets/prosper-home-night-20261013.webp" width="1536" height="1024" alt="A solar home and garden lit from within after nightfall" fetchpriority="high">
   </a><figcaption>Residential solar <span>Illustration</span></figcaption></figure>
 </section>`;
 
